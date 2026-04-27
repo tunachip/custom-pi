@@ -66,8 +66,11 @@ Parent task owned by agent with low thinking.
 ## Intended command flow
 
 - `/todo-show` inspect open items
+- `/todo-active` show current active item
 - `/todo-pick` choose active item
 - `/todo-next` auto-pick first open `#agent:*` or `#open` item
 - `/todo-assign` assign active item to `human`, `open`, or `agent:<level>`
 - `/todo-done` mark active item done
 - `/todo-clear` clear active marker
+- active `#agent:*` item sets pi thinking level automatically before each agent run
+- after each changed agent turn, extension commits and pushes on `dev-pi-agent`
